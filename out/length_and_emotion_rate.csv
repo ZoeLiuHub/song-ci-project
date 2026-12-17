@@ -1,0 +1,6 @@
+﻿group,poems,characters,mean_chars_per_poem,emotion_word_occurrences,emotion_occurrences_per1000chars
+春,6930,480625,69.4,5626,11.71
+夏,76,6371,83.8,29,4.55
+秋,2676,198617,74.2,2525,12.71
+冬,65,4431,68.2,27,6.09
+none,10571,662681,62.7,6261,9.45
