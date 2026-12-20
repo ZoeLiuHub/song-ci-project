@@ -28,7 +28,3 @@ print('unknown/anonymous:', {k: v for k, v in auth.items() if k in ('无名氏',
 lens = [len(''.join(r['sents'])) for r in clean]
 import statistics
 print('chars per poem: median', statistics.median(lens), 'mean', round(statistics.mean(lens),1), 'min', min(lens), 'max', max(lens), 'total chars', sum(lens))
-# traditional characters check
-trad = set('愁無風為說這個來時國學會長開見')
-c = sum(1 for r in clean if any(ch in ''.join(r['sents']) for ch in '無風為說這個來時國學會長開見'))
-print('poems containing common traditional-only chars:', c)
